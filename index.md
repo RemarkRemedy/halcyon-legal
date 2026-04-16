@@ -1,7 +1,7 @@
 # Privacy Policy for Halcyon
 
 **Publisher:** Halcyon
-**Contact:** lucaskws5@gmail.com
+**Contact:** lucaskwz5@gmail.com
 **Effective date:** 16 April 2026
 **Last updated:** 16 April 2026
 
@@ -58,15 +58,15 @@ Each processor handles data according to its own privacy policy. We do not share
 
 - Your data is retained for as long as your account is active.
 - You can delete your account at any time from within the app. When you do, we delete your account data from our databases. Backups may persist for up to 30 days before being overwritten.
-- You can also email **lucaskws5@gmail.com** to request deletion.
+- You can also email **lucaskwz5@gmail.com** to request deletion.
 
 ## 5. Your rights
 
-Depending on where you live, you may have rights under laws such as GDPR, CCPA, or Singapore's PDPA, including the right to access, correct, or delete your data, and to object to certain processing. To exercise any of these rights, email **lucaskws5@gmail.com**.
+Depending on where you live, you may have rights under laws such as GDPR, CCPA, or Singapore's PDPA, including the right to access, correct, or delete your data, and to object to certain processing. To exercise any of these rights, email **lucaskwz5@gmail.com**.
 
 ## 6. Children
 
-Halcyon is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us personal information, email **lucaskws5@gmail.com** and we will delete it.
+Halcyon is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us personal information, email **lucaskwz5@gmail.com** and we will delete it.
 
 ## 7. Security
 
@@ -78,4 +78,4 @@ If we make material changes, we will update the "Last updated" date above and, w
 
 ## 9. Contact
 
-Questions or requests: **lucaskws5@gmail.com**
+Questions or requests: **lucaskwz5@gmail.com**
